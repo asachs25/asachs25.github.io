@@ -5,7 +5,7 @@
     "image": "projects/sonara-cover.svg",
     "imageAlt": "Illustration of a mixed two-speaker recording being split into separate Speaker A and Speaker B audio tracks, with a 15 dB SI-SDR result",
     "description": "Sonara takes a single recording of two people talking and separates it into two audio files, one for Speaker A and one for Speaker B. We trained a Dual-Path RNN (DPRNN) from scratch on the Open Yap1k dataset and reached 15 dB SI-SDR. The original plan also included turning the separated audio into a live script showing who said what.",
-    "myRole": "I was the project owner: I led the team, delegated work and concentrated mostly on data exploration and visualization.",
+    "myRole": "I was the project owner: I led the team, delegated work and concentrated mostly on data exploration, visualization and understanding the model.",
     "highlights": [
       "Built training data by mixing the two speakers' audio as inputs and keeping each speaker's clean audio as targets",
       "Trained the DPRNN with an SI-SDR loss, a standard measure of how cleanly each voice is separated",
