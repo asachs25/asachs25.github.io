@@ -145,6 +145,22 @@
     }
   ],
 
+  "hobbiesIntro": "When I'm not working with data, you'll usually find me doing one of these.",
+  "hobbies": [
+    { "emoji": "🏋️", "name": "Gym" },
+    { "emoji": "🎾", "name": "Tennis" },
+    { "emoji": "🥊", "name": "Boxing" },
+    { "emoji": "🎵", "name": "Music" },
+    { "emoji": "🎛️", "name": "Music production" },
+    { "emoji": "📷", "name": "Photography" },
+    { "emoji": "✈️", "name": "Travelling" },
+    { "emoji": "🍳", "name": "Cooking" },
+    { "emoji": "☕", "name": "Coffee" },
+    { "emoji": "📚", "name": "Reading" },
+    { "emoji": "💻", "name": "Coding" },
+    { "emoji": "🛠️", "name": "Building apps" }
+  ],
+
   "contact": {
     "intro": "I'm open to data science roles and projects that help teams understand people and make clearer decisions. The best way to reach me is by email.",
     "email": "asachs25@icloud.com",

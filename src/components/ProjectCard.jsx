@@ -22,8 +22,8 @@ export default function ProjectCard({ project }) {
 
         <div className="col-md-7">
           <div className="card-body p-4 d-flex flex-column h-100">
-            <h3 className="h4 mb-1">{title}</h3>
-            {subtitle && <p className="text-muted-custom small mb-3">{subtitle}</p>}
+            <h3 className="item-title mb-1">{title}</h3>
+            {subtitle && <p className="meta mb-3">{subtitle}</p>}
 
             <p>{description}</p>
 
@@ -34,7 +34,7 @@ export default function ProjectCard({ project }) {
             )}
 
             {highlights?.length > 0 && (
-              <ul className="small mb-3">
+              <ul className="mb-3">
                 {highlights.map((item) => (
                   <li key={item}>{item}</li>
                 ))}

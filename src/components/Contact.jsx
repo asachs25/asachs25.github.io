@@ -6,7 +6,7 @@ export default function Contact() {
   const { intro, email, github, linkedin } = site.contact
 
   return (
-    <section id="contact" className="section section-alt">
+    <section id="contact" className="section">
       <div className="container">
         <div className="contact-block text-center">
           <h2 className="section-title text-center">Contact</h2>

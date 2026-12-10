@@ -3,7 +3,25 @@
    Mobile-first: base styles are for phones, @media (min-width) adds larger screens.
    ========================================================================== */
 
+/* ---------- Type scale: every text size on the site lives here ----------
+   clamp(smallest, preferred, largest) grows smoothly from phone to desktop. */
+:root {
+  --fs-h1: clamp(2.5rem, 1.6rem + 3.5vw, 3.75rem);       /* your name: 40 → 60px */
+  --fs-h2: clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem);      /* section titles: 28 → 36px */
+  --fs-tagline: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);  /* "Data Scientist": 20 → 24px */
+  --fs-subsection: clamp(1.375rem, 1.2rem + 0.6vw, 1.625rem); /* "Education": 22 → 26px */
+  --fs-item: clamp(1.125rem, 1rem + 0.4vw, 1.25rem);     /* project and job titles: 18 → 20px */
+  --fs-lead: 1.125rem;   /* intro paragraphs: 18px */
+  --fs-body: 1rem;       /* all reading text: 16px */
+  --fs-card-heading: 1.0625rem; /* small card headings: 17px */
+  --fs-meta: 0.875rem;   /* dates, places, subtitles: 14px */
+  --fs-tag: 0.8125rem;   /* skill tags: 13px */
+  --fs-label: 0.8125rem; /* uppercase labels: 13px */
+}
+
 body {
+  font-size: var(--fs-body);
+  line-height: 1.6;
   background-color: var(--color-bg);
   color: var(--color-text);
   transition: background-color 0.2s ease, color 0.2s ease;
@@ -46,6 +64,39 @@ a:hover {
   color: var(--color-text-muted);
 }
 
+/* ---------- Text styles ---------- */
+
+h1, h2, h3, h4 {
+  line-height: 1.2;
+}
+
+.lead {
+  font-size: var(--fs-lead);
+  font-weight: 400; /* Bootstrap's default (300) is too thin on a dark background */
+  line-height: 1.65;
+}
+
+.meta {
+  font-size: var(--fs-meta);
+  color: var(--color-text-muted);
+}
+
+.item-title {
+  font-size: var(--fs-item);
+  font-weight: 600;
+}
+
+.subsection-title {
+  font-size: var(--fs-subsection);
+  font-weight: 700;
+  margin: 3rem 0 1.25rem;
+}
+
+.card-heading {
+  font-size: var(--fs-card-heading);
+  font-weight: 600;
+}
+
 /* ---------- Navigation ---------- */
 
 .site-nav {
@@ -79,6 +130,12 @@ section {
 }
 
 /* ---------- Buttons ---------- */
+
+/* Large buttons: slightly bigger than body text, not oversized */
+.btn-lg {
+  font-size: var(--fs-card-heading);
+  padding: 0.6rem 1.25rem;
+}
 
 .btn-brand {
   background-color: var(--color-button);
@@ -140,6 +197,7 @@ section {
 }
 
 .section-title {
+  font-size: var(--fs-h2);
   font-weight: 700;
   margin-bottom: 2rem;
 }
@@ -195,8 +253,14 @@ section {
   margin-bottom: 0.25rem;
 }
 
+.hero-name {
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
 .hero-tagline {
-  font-size: 1.5rem;
+  font-size: var(--fs-tagline);
   font-weight: 600;
   color: var(--color-primary-text);
   margin-bottom: 1.25rem;
@@ -209,8 +273,8 @@ section {
 /* ---------- About ---------- */
 
 .about-text {
-  font-size: 1.1rem;
-  line-height: 1.75;
+  font-size: var(--fs-lead);
+  line-height: 1.7;
 }
 
 /* Centred section titles (used in Contact) */
@@ -239,12 +303,57 @@ section {
 .glance dt {
   color: var(--color-text-muted);
   font-weight: 500;
+  white-space: nowrap; /* keep labels like "Before tech" on one line */
 }
 
 .glance dd {
   margin: 0;
   text-align: right;
   font-weight: 600;
+}
+
+/* ---------- Beyond work (hobbies) ---------- */
+
+.hobby-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* Each hobby is a small pill: emoji + name side by side */
+.hobby-tile {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 1rem 0.45rem 0.75rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.hobby-emoji {
+  font-size: 1.25rem;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.hobby-name {
+  font-size: var(--fs-body);
+  font-weight: 500;
+}
+
+/* A little lift and wiggle on hover */
+.hobby-tile:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+}
+
+.hobby-tile:hover .hobby-emoji {
+  transform: rotate(-10deg) scale(1.15);
 }
 
 /* ---------- Contact ---------- */
@@ -287,10 +396,11 @@ section {
 }
 
 .skill-category {
+  font-size: var(--fs-label);
   color: var(--color-accent-text);
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.08em;
   margin-bottom: 1rem;
 }
 
@@ -310,7 +420,7 @@ section {
   color: var(--color-tag-text);
   padding: 0.3rem 0.75rem;
   border-radius: 999px;
-  font-size: 0.85rem;
+  font-size: var(--fs-tag);
   font-weight: 500;
 }
 
@@ -397,7 +507,9 @@ section {
     scroll-behavior: auto !important;
   }
 
-  .project-card:hover {
+  .project-card:hover,
+  .hobby-tile:hover,
+  .hobby-tile:hover .hobby-emoji {
     transform: none;
   }
 }

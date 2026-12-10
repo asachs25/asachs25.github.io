@@ -4,6 +4,7 @@ import About from './components/About.jsx'
 import Projects from './components/Projects.jsx'
 import Skills from './components/Skills.jsx'
 import Experience from './components/Experience.jsx'
+import Hobbies from './components/Hobbies.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 
@@ -30,6 +31,7 @@ export default function App() {
         <Projects />
         <Skills />
         <Experience />
+        <Hobbies />
         <Contact />
       </main>
 

@@ -12,7 +12,7 @@ export default function Hero() {
           <div className="col-md-7 order-2 order-md-1">
             <div className="hero-content fade-up">
               <p className="eyebrow">Hi, I'm</p>
-              <h1 className="display-4 fw-bold mb-2">{site.name}</h1>
+              <h1 className="hero-name mb-2">{site.name}</h1>
               <p className="hero-tagline">{site.tagline}</p>
               <p className="lead hero-intro">{site.heroIntro}</p>
               <p className="text-muted-custom mb-4">📍 {site.location}</p>
