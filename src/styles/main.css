@@ -1,0 +1,338 @@
+/* ==========================================================================
+   Layout and components. Colours come from theme.css — don't put hex codes here.
+   Mobile-first: base styles are for phones, @media (min-width) adds larger screens.
+   ========================================================================== */
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+a {
+  color: var(--color-primary-text);
+}
+
+a:hover {
+  color: var(--color-accent-text);
+}
+
+/* ---------- Accessibility ---------- */
+
+/* A clearly visible outline for keyboard users */
+:focus-visible {
+  outline: 3px solid var(--color-focus) !important;
+  outline-offset: 3px;
+  box-shadow: none !important;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 2000;
+  padding: 0.5rem 1rem;
+  background: var(--color-button);
+  color: var(--color-button-text);
+  border-radius: 0.375rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+  color: var(--color-button-text);
+}
+
+.text-muted-custom {
+  color: var(--color-text-muted);
+}
+
+/* ---------- Navigation ---------- */
+
+.site-nav {
+  background-color: var(--color-nav-bg);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-nav .navbar-brand {
+  color: var(--color-text);
+}
+
+.site-nav .nav-link {
+  color: var(--color-text-muted);
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav .nav-link:hover {
+  color: var(--color-text);
+}
+
+/* The current section */
+.site-nav .nav-link.active {
+  color: var(--color-primary-text);
+  border-bottom-color: var(--color-primary);
+}
+
+/* Stop the fixed nav covering section headings when you jump to them */
+section {
+  scroll-margin-top: 70px;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-brand {
+  background-color: var(--color-button);
+  border-color: var(--color-button);
+  color: var(--color-button-text);
+}
+
+.btn-brand:hover,
+.btn-brand:active {
+  background-color: var(--color-button-hover) !important;
+  border-color: var(--color-button-hover) !important;
+  color: var(--color-button-text) !important;
+}
+
+.btn-outline-brand {
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary-text);
+  background: transparent;
+}
+
+.btn-outline-brand:hover,
+.btn-outline-brand:active {
+  background-color: var(--color-tag-bg) !important;
+  border-color: var(--color-primary) !important;
+  color: var(--color-primary-text) !important;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  color: var(--color-text);
+}
+
+.icon-btn:hover {
+  color: var(--color-primary-text);
+  border-color: var(--color-primary);
+}
+
+.icon-btn-lg {
+  width: 52px;
+  height: 52px;
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+/* Little gradient bar under each section title */
+.section-title::after {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin-top: 0.6rem;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding: 6rem 0 3rem;
+  background: radial-gradient(
+    ellipse at top right,
+    var(--color-tag-bg),
+    transparent 60%
+  );
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.eyebrow {
+  color: var(--color-accent-text);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.hero-tagline {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-primary-text);
+  margin-bottom: 1.25rem;
+}
+
+.hero-intro {
+  color: var(--color-text);
+}
+
+/* ---------- About ---------- */
+
+.about-text {
+  font-size: 1.1rem;
+  line-height: 1.75;
+}
+
+/* ---------- Cards ---------- */
+
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.project-card {
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+}
+
+.project-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+  background-color: var(--color-bg);
+}
+
+.project-role {
+  border-left: 3px solid var(--color-accent);
+  padding-left: 0.75rem;
+}
+
+.skill-category {
+  color: var(--color-accent-text);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+/* ---------- Tags ---------- */
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.tag {
+  background-color: var(--color-tag-bg);
+  color: var(--color-tag-text);
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* ---------- Experience timeline ---------- */
+
+.timeline {
+  border-left: 2px solid var(--color-border);
+  margin-left: 0.5rem;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 1.75rem;
+  padding-bottom: 2rem;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 0.35rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  border: 3px solid var(--color-bg);
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  padding: 2rem 0;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+}
+
+/* ---------- Larger screens ---------- */
+
+@media (min-width: 768px) {
+  .section {
+    padding: 6rem 0;
+  }
+
+  .site-nav .nav-link {
+    margin-left: 0.5rem;
+  }
+}
+
+/* ---------- Gentle animation ---------- */
+
+.fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Smooth scrolling only for people who haven't asked for reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Respect "reduce motion": switch off animations and movement */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .project-card:hover {
+    transform: none;
+  }
+}

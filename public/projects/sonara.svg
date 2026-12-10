@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- PLACEHOLDER: replace with a real screenshot (e.g. sonara.png) and update "image" in projects.json -->
+  <rect width="800" height="500" fill="#0f172a"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round">
+    <path d="M60 250 Q100 170 140 250 T220 250 T300 250 T380 250" stroke="#94a3b8"/>
+    <path d="M380 250 C450 250 470 170 540 170 Q570 120 600 170 T660 170 T720 170" stroke="#60a5fa"/>
+    <path d="M380 250 C450 250 470 330 540 330 Q570 380 600 330 T660 330 T720 330" stroke="#818cf8"/>
+  </g>
+  <text x="740" y="176" font-family="Arial, sans-serif" font-size="22" fill="#60a5fa">A</text>
+  <text x="740" y="336" font-family="Arial, sans-serif" font-size="22" fill="#818cf8">B</text>
+  <text x="400" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#94a3b8">Screenshot coming soon</text>
+</svg>

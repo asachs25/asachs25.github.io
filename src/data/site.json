@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "title": "Annette Sachs | Data Scientist",
+    "description": "Portfolio of Annette Sachs, a data scientist working where data, behavior and storytelling meet. Projects, skills and experience.",
+    "siteUrl": "https://asachs25.github.io/",
+    "ogImage": "og-image.png"
+  },
+
+  "name": "Annette Sachs",
+  "tagline": "Data Scientist",
+  "heroIntro": "I work where data, behavior and storytelling meet: finding patterns, understanding why people behave the way they do, and turning that into a story others can act on.",
+  "location": "Tokyo, Japan",
+
+  "about": [
+    "I'm originally from Costa Rica, studied in Boston, and moved to Germany to start my career at Deloitte in Munich. As a financial services consultant, I worked on regulatory reporting and AI tools for compliance. My passion for coffee led me to co-found Café Tres Monas, a social enterprise in Costa Rica that supports women coffee producers.",
+    "What I enjoyed most along the way was the data itself: finding patterns, understanding why people behave the way they do, and turning that into a story others can act on. That's what led me into tech and to complete Le Wagon's Data Science & AI bootcamp.",
+    "Now I want to work where data, behavior and storytelling meet. I'm interested in projects that help teams understand people and make clearer decisions. I speak Spanish, English and German, and I'm based in Tokyo, usually with a good cup of coffee in hand. ☕"
+  ],
+
+  "skills": [
+    {
+      "category": "Data & Programming",
+      "items": ["Python", "R", "SQL", "pandas", "NumPy", "Statistics", "Matplotlib", "Seaborn", "Jupyter"]
+    },
+    {
+      "category": "Machine Learning",
+      "items": ["Supervised learning", "Unsupervised learning", "Ensemble methods", "Feature engineering", "Model evaluation & tuning", "scikit-learn"]
+    },
+    {
+      "category": "Deep Learning & GenAI",
+      "items": ["CNNs", "RNNs", "Transformers", "RAG pipelines", "LangChain", "LangGraph"]
+    },
+    {
+      "category": "AI & Automation",
+      "items": ["Prompt Engineering", "LLM Applications", "Process Automation"]
+    },
+    {
+      "category": "Cloud & Development Tools",
+      "items": ["Cloud Infrastructure", "Docker", "Git", "Jupyter Notebook"]
+    },
+    {
+      "category": "Delivery & Tools",
+      "items": ["Agile/Scrum", "Test Management", "Jira", "Confluence", "ALM Octane"]
+    }
+  ],
+
+  "certifications": [
+    { "name": "ISTQB® Certified Tester — Foundation Level (CTFL)", "year": "2025" }
+  ],
+
+  "languages": [
+    { "language": "Spanish", "level": "Native" },
+    { "language": "English", "level": "Fluent" },
+    { "language": "German", "level": "Advanced" }
+  ],
+
+  "experience": [
+    {
+      "organization": "Deloitte",
+      "location": "Munich, Germany",
+      "roles": [
+        { "title": "Consultant, Test Management (Financial Services)", "dates": "June 2025 – July 2026" },
+        { "title": "Intern, Test Management (Financial Services)", "dates": "Dec 2024 – May 2025" }
+      ],
+      "highlights": [
+        "Built a multi-agent AI tool that reconstructs data mappings from SQL and Excel artifacts, detects discrepancies, and enables regulatory analysis via a document-grounded knowledge base",
+        "Coordinated testing governance for complex banking modernization programs spanning multiple business domains",
+        "Oversaw SIT, UAT, and regression execution across distributed teams and vendors",
+        "Partnered with business, technology, and compliance stakeholders to align system capabilities with regulatory requirements"
+      ]
+    },
+    {
+      "organization": "Café Tres Monas",
+      "location": "San José, Costa Rica",
+      "roles": [
+        { "title": "Co-Founder, Business Manager", "dates": "July 2020 – Present" }
+      ],
+      "highlights": [
+        "Co-founded a social enterprise supporting women coffee producers, delivering training programs to 50+ participants nationwide",
+        "Secured an international export partnership with a U.S. coffee roaster, enabling shipment of 13,000 kg of green coffee to the United States",
+        "Directed supplier coordination, production planning, and delivery timelines to meet commercial commitments",
+        "Built brand identity, digital presence, and go-to-market strategy to expand national sales"
+      ]
+    },
+    {
+      "organization": "Rosenberg STEP Program, Suffolk University",
+      "location": "Boston, MA",
+      "roles": [
+        { "title": "Media Production Assistant", "dates": "Sept 2023 – May 2024" }
+      ],
+      "highlights": [
+        "Improved workflow efficiency by optimizing a Python-based transcription and translation tool",
+        "Analyzed large datasets to inform data storage and software decisions",
+        "Directed recording and postproduction of podcasts and video content"
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "school": "Le Wagon",
+      "program": "Data Science & AI Bootcamp",
+      "location": "Tokyo, Japan",
+      "dates": "Oct – Dec 2026",
+      "details": "Project-based training in Python, SQL, statistics, machine learning, deep learning, GenAI/RAG and ML-Ops (Docker, GCP). Final project: Sonara."
+    },
+    {
+      "school": "Suffolk University, Sawyer Business School",
+      "program": "BSBA, Business Analytics and Information Systems",
+      "location": "Boston, MA",
+      "dates": "May 2024",
+      "details": "Honors research project: Large Language Models & Prompt Engineering. Study abroad in Prague, Czech Republic."
+    }
+  ],
+
+  "transferable": [
+    {
+      "title": "Testing mindset → trustworthy models",
+      "text": "Running SIT, UAT and regression testing on regulatory platforms translate directly into validating data pipelines, checking assumptions and evaluating models carefully."
+    },
+    {
+      "title": "Regulatory data → data quality",
+      "text": "Regulatory reporting is all about data lineage, mappings and catching discrepancies — the same discipline good analysis depends on."
+    },
+    {
+      "title": "Stakeholders → storytelling",
+      "text": "Working between business, technology and compliance teams taught me to explain technical findings so people can act on them."
+    },
+    {
+      "title": "Founder → ownership",
+      "text": "Building Café Tres Monas from the ground up means I'm used to owning outcomes end to end, from planning to delivery."
+    }
+  ],
+
+  "contact": {
+    "intro": "I'm open to data science roles and projects that help teams understand people and make clearer decisions. The best way to reach me is by email.",
+    "email": "asachs25@icloud.com",
+    "github": "https://github.com/asachs25",
+    "linkedin": "https://www.linkedin.com/in/annette-sachs25"
+  }
+}

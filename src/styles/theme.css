@@ -1,0 +1,63 @@
+/* ==========================================================================
+   THEME — every colour on the site lives in this file.
+   Change a value here and it changes everywhere.
+
+   Your brand colours:  background #0f172a · primary #3b82f6 · accent #6366f1
+   Some shades are adjusted so text stays readable (WCAG AA contrast, 4.5:1+).
+   ========================================================================== */
+
+/* ---------- Dark mode (the default) ---------- */
+[data-bs-theme='dark'] {
+  --color-bg: #0f172a;            /* your background */
+  --color-surface: #1e293b;       /* cards, slightly lighter than the background */
+  --color-border: #334155;
+  --color-text: #e2e8f0;
+  --color-text-muted: #94a3b8;
+
+  --color-primary: #3b82f6;       /* your primary: borders, highlights, decoration */
+  --color-primary-text: #60a5fa;  /* lighter blue for text and links: readable on cards too */
+  --color-button: #2563eb;        /* deeper blue, so white button text passes contrast */
+  --color-button-hover: #1d4ed8;
+  --color-button-text: #ffffff;
+
+  --color-accent: #6366f1;        /* your accent: gradients, timeline dots */
+  --color-accent-text: #818cf8;   /* lighter indigo for text: #6366f1 is too dark on #0f172a */
+
+  --color-tag-bg: rgba(99, 102, 241, 0.16);
+  --color-tag-text: #c7d2fe;
+
+  --color-focus: #93c5fd;         /* keyboard focus outline */
+  --color-nav-bg: rgba(15, 23, 42, 0.85);
+}
+
+/* ---------- Light mode ---------- */
+[data-bs-theme='light'] {
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-border: #e2e8f0;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+
+  --color-primary: #3b82f6;
+  --color-primary-text: #1d4ed8;  /* darker blue: readable on white */
+  --color-button: #2563eb;
+  --color-button-hover: #1d4ed8;
+  --color-button-text: #ffffff;
+
+  --color-accent: #6366f1;
+  --color-accent-text: #4338ca;   /* darker indigo: readable on white */
+
+  --color-tag-bg: #eef2ff;
+  --color-tag-text: #3730a3;
+
+  --color-focus: #1d4ed8;
+  --color-nav-bg: rgba(248, 250, 252, 0.88);
+}
+
+/* Tell Bootstrap to use our colours for its own components. */
+[data-bs-theme] {
+  --bs-body-bg: var(--color-bg);
+  --bs-body-color: var(--color-text);
+  --bs-border-color: var(--color-border);
+  --bs-heading-color: var(--color-text);
+}
