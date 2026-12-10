@@ -2,8 +2,8 @@
   {
     "title": "Sonara",
     "subtitle": "Two-speaker speech separation · Le Wagon final project",
-    "image": "projects/sonara.svg",
-    "imageAlt": "Placeholder image for the Sonara project, showing a sound wave splitting into two",
+    "image": "projects/sonara-cover.svg",
+    "imageAlt": "Illustration of a mixed two-speaker recording being split into separate Speaker A and Speaker B audio tracks, with a 15 dB SI-SDR result",
     "description": "Sonara takes a single recording of two people talking and separates it into two audio files, one for Speaker A and one for Speaker B. We trained a Dual-Path RNN (DPRNN) from scratch on the Open Yap1k dataset and reached 15 dB SI-SDR. The original plan also included turning the separated audio into a live script showing who said what.",
     "myRole": "I was the project owner: I led the team, delegated work and concentrated mostly on data exploration and visualization.",
     "highlights": [

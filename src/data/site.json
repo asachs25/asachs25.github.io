@@ -10,6 +10,8 @@
   "tagline": "Data Scientist",
   "heroIntro": "I work where data, behavior and storytelling meet: finding patterns, understanding why people behave the way they do, and turning that into a story others can act on.",
   "location": "Tokyo, Japan",
+  "photo": "annette-sachs.jpg",
+  "photoAlt": "Annette Sachs smiling on a city street",
 
   "about": [
     "I'm originally from Costa Rica, studied in Boston, and moved to Germany to start my career at Deloitte in Munich. As a financial services consultant, I worked on regulatory reporting and AI tools for compliance. My passion for coffee led me to co-found Café Tres Monas, a social enterprise in Costa Rica that supports women coffee producers.",
@@ -101,6 +103,8 @@
       "school": "Le Wagon",
       "program": "Data Science & AI Bootcamp",
       "location": "Tokyo, Japan",
+  "photo": "annette-sachs.jpg",
+  "photoAlt": "Annette Sachs smiling on a city street",
       "dates": "Oct – Dec 2026",
       "details": "Project-based training in Python, SQL, statistics, machine learning, deep learning, GenAI/RAG and ML-Ops (Docker, GCP). Final project: Sonara."
     },
