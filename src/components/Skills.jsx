@@ -2,7 +2,7 @@ import site from '../data/site.json'
 
 export default function Skills() {
   return (
-    <section id="skills" className="section">
+    <section id="skills" className="section section-alt">
       <div className="container">
         <h2 className="section-title">Skills</h2>
 

@@ -13,6 +13,15 @@
   "photo": "annette-sachs.jpg",
   "photoAlt": "Annette Sachs smiling on a city street",
 
+  "atAGlance": [
+    { "label": "Based in", "value": "Tokyo, Japan" },
+    { "label": "Focus", "value": "Data, behavior & storytelling" },
+    { "label": "Training", "value": "Le Wagon Data Science & AI, 2026" },
+    { "label": "Before tech", "value": "Consultant at Deloitte, Munich" },
+    { "label": "Founder", "value": "Café Tres Monas, Costa Rica" },
+    { "label": "Languages", "value": "Spanish · English · German" }
+  ],
+
   "about": [
     "I'm originally from Costa Rica, studied in Boston, and moved to Germany to start my career at Deloitte in Munich. As a financial services consultant, I worked on regulatory reporting and AI tools for compliance. My passion for coffee led me to co-found Café Tres Monas, a social enterprise in Costa Rica that supports women coffee producers.",
     "What I enjoyed most along the way was the data itself: finding patterns, understanding why people behave the way they do, and turning that into a story others can act on. That's what led me into tech and to complete Le Wagon's Data Science & AI bootcamp.",

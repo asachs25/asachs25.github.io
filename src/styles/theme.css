@@ -29,6 +29,7 @@
   --color-focus: #93c5fd;         /* keyboard focus outline */
   --color-nav-bg: rgba(15, 23, 42, 0.85);
   --color-image-bg: #0f172a;      /* behind project images */
+  --color-section-alt: #131c31;   /* every other section, for rhythm */
 }
 
 /* ---------- Light mode ---------- */
@@ -54,6 +55,7 @@
   --color-focus: #1d4ed8;
   --color-nav-bg: rgba(248, 250, 252, 0.88);
   --color-image-bg: #0f172a;      /* project images are dark, so keep this dark */
+  --color-section-alt: #eef2f7;
 }
 
 /* Tell Bootstrap to use our colours for its own components. */

@@ -6,17 +6,16 @@ export default function Contact() {
   const { intro, email, github, linkedin } = site.contact
 
   return (
-    <section id="contact" className="section">
+    <section id="contact" className="section section-alt">
       <div className="container">
-        <h2 className="section-title">Contact</h2>
-        <p className="lead col-lg-8">{intro}</p>
+        <div className="contact-block text-center">
+          <h2 className="section-title text-center">Contact</h2>
+          <p className="lead mb-4">{intro}</p>
 
-        <a href={`mailto:${email}`} className="btn btn-brand btn-lg mt-2 mb-4">
-          <EmailIcon /> <span className="ms-2">{email}</span>
-        </a>
-
-        <ul className="list-unstyled d-flex gap-3">
-          <li>
+          <div className="d-flex flex-wrap justify-content-center align-items-center gap-3">
+            <a href={`mailto:${email}`} className="btn btn-brand btn-lg">
+              <EmailIcon /> <span className="ms-2">{email}</span>
+            </a>
             <a
               href={github}
               className="btn icon-btn icon-btn-lg"
@@ -26,8 +25,6 @@ export default function Contact() {
             >
               <GitHubIcon size={24} />
             </a>
-          </li>
-          <li>
             <a
               href={linkedin}
               className="btn icon-btn icon-btn-lg"
@@ -37,8 +34,8 @@ export default function Contact() {
             >
               <LinkedInIcon size={24} />
             </a>
-          </li>
-        </ul>
+          </div>
+        </div>
       </div>
     </section>
   )

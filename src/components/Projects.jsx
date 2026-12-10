@@ -8,7 +8,7 @@ export default function Projects() {
         <h2 className="section-title">Projects</h2>
         <div className="row g-4">
           {projects.map((project) => (
-            <div className="col-12 col-lg-10" key={project.title}>
+            <div className="col-12" key={project.title}>
               <ProjectCard project={project} />
             </div>
           ))}
