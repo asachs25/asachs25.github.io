@@ -2,60 +2,61 @@
    THEME — every colour on the site lives in this file.
    Change a value here and it changes everywhere.
 
-   Your brand colours:  background #0f172a · primary #3b82f6 · accent #6366f1
-   Some shades are adjusted so text stays readable (WCAG AA contrast, 4.5:1+).
+   Charcoal and greys for the base, ruby (#c1121f / #9b111e) used sparingly:
+   buttons, the active nav link, section underlines, the photo ring.
+   Every text colour passes WCAG AA contrast (4.5:1+).
    ========================================================================== */
 
 /* ---------- Dark mode (the default) ---------- */
 [data-bs-theme='dark'] {
-  --color-bg: #0f172a;            /* your background */
-  --color-surface: #1e293b;       /* cards, slightly lighter than the background */
-  --color-border: #334155;
-  --color-text: #e2e8f0;
-  --color-text-muted: #94a3b8;
+  --color-bg: #111113;            /* charcoal */
+  --color-surface: #1b1b1f;       /* cards */
+  --color-border: #2e2e33;
+  --color-text: #ececee;
+  --color-text-muted: #a1a1aa;
 
-  --color-primary: #3b82f6;       /* your primary: borders, highlights, decoration */
-  --color-primary-text: #60a5fa;  /* lighter blue for text and links: readable on cards too */
-  --color-button: #2563eb;        /* deeper blue, so white button text passes contrast */
-  --color-button-hover: #1d4ed8;
+  --color-primary: #c1121f;       /* ruby: underlines, active nav, photo ring */
+  --color-primary-text: #ff6b7f;  /* lighter ruby for text and links */
+  --color-button: #b3131f;        /* white button text on this passes contrast */
+  --color-button-hover: #9b111e;
   --color-button-text: #ffffff;
 
-  --color-accent: #6366f1;        /* your accent: gradients, timeline dots */
-  --color-accent-text: #818cf8;   /* lighter indigo for text: #6366f1 is too dark on #0f172a */
+  --color-accent: #71717a;        /* grey: timeline dots, gradient ends, glows */
+  --color-accent-text: #d4d4d8;   /* light grey for small headings */
 
-  --color-tag-bg: rgba(99, 102, 241, 0.16);
-  --color-tag-text: #c7d2fe;
+  --color-tag-bg: rgba(255, 255, 255, 0.08);
+  --color-tag-text: #d4d4d8;
 
-  --color-focus: #93c5fd;         /* keyboard focus outline */
-  --color-nav-bg: rgba(15, 23, 42, 0.85);
-  --color-image-bg: #0f172a;      /* behind project images */
-  --color-section-alt: #131c31;   /* every other section, for rhythm */
+  --color-focus: #ff8fa0;         /* keyboard focus outline */
+  --color-nav-bg: rgba(17, 17, 19, 0.85);
+  --color-image-bg: #111113;      /* behind project images */
+  --color-section-alt: #161618;   /* every other section, for rhythm */
 }
 
 /* ---------- Light mode ---------- */
 [data-bs-theme='light'] {
-  --color-bg: #f8fafc;
+  --color-bg: #fafafa;
   --color-surface: #ffffff;
-  --color-border: #e2e8f0;
-  --color-text: #0f172a;
-  --color-text-muted: #475569;
+  --color-border: #e4e4e7;
+  --color-text: #18181b;
+  --color-text-muted: #52525b;
 
-  --color-primary: #3b82f6;
-  --color-primary-text: #1d4ed8;  /* darker blue: readable on white */
-  --color-button: #2563eb;
-  --color-button-hover: #1d4ed8;
+  --color-primary: #9b111e;
+  --color-primary-text: #9b111e;  /* deep ruby: readable on white */
+  --color-button: #9b111e;
+  --color-button-hover: #7a0d17;
   --color-button-text: #ffffff;
 
-  --color-accent: #6366f1;
-  --color-accent-text: #4338ca;   /* darker indigo: readable on white */
+  --color-accent: #a1a1aa;
+  --color-accent-text: #3f3f46;
 
-  --color-tag-bg: #eef2ff;
-  --color-tag-text: #3730a3;
+  --color-tag-bg: #f4f4f5;
+  --color-tag-text: #3f3f46;
 
-  --color-focus: #1d4ed8;
-  --color-nav-bg: rgba(248, 250, 252, 0.88);
-  --color-image-bg: #0f172a;      /* project images are dark, so keep this dark */
-  --color-section-alt: #eef2f7;
+  --color-focus: #9b111e;
+  --color-nav-bg: rgba(250, 250, 250, 0.88);
+  --color-image-bg: #111113;      /* project images are dark, so keep this dark */
+  --color-section-alt: #f4f4f5;
 }
 
 /* Tell Bootstrap to use our colours for its own components. */
