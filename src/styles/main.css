@@ -143,6 +143,15 @@ section {
   color: var(--color-button-text);
 }
 
+.btn-brand {
+  transition: box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+/* Soft electric glow when a main button is hovered */
+.btn-brand:hover {
+  box-shadow: 0 6px 24px -6px var(--color-primary);
+}
+
 .btn-brand:hover,
 .btn-brand:active {
   background-color: var(--color-button-hover) !important;
@@ -237,7 +246,7 @@ section {
   border: 5px solid var(--color-bg);
   box-shadow:
     0 0 0 3px var(--color-primary),
-    0 24px 60px -20px var(--color-accent);
+    0 0 48px -8px var(--color-primary); /* electric glow */
 }
 
 @media (min-width: 768px) {
